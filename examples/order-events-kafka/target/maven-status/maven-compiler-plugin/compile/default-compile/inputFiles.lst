@@ -1,0 +1,9 @@
+D:\ws-ai-explore\copilot-skills\examples\order-events-kafka\src\main\java\com\example\orders\messaging\OrderProducer.java
+D:\ws-ai-explore\copilot-skills\examples\order-events-kafka\src\main\java\com\example\orders\messaging\OrderConsumer.java
+D:\ws-ai-explore\copilot-skills\examples\order-events-kafka\src\main\java\com\example\orders\messaging\OrderDlqConsumer.java
+D:\ws-ai-explore\copilot-skills\examples\order-events-kafka\src\main\java\com\example\orders\config\KafkaConfig.java
+D:\ws-ai-explore\copilot-skills\examples\order-events-kafka\src\main\java\com\example\orders\OrderEventsApplication.java
+D:\ws-ai-explore\copilot-skills\examples\order-events-kafka\src\main\java\com\example\orders\web\OrderController.java
+D:\ws-ai-explore\copilot-skills\examples\order-events-kafka\src\main\java\com\example\orders\exception\ValidationException.java
+D:\ws-ai-explore\copilot-skills\examples\order-events-kafka\src\main\java\com\example\orders\service\OrderService.java
+D:\ws-ai-explore\copilot-skills\examples\order-events-kafka\src\main\java\com\example\orders\event\OrderEvent.java
